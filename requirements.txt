@@ -4,7 +4,8 @@ torch
 accelerate
 
 langchain==0.2.16
-langchain-community
+langchain-community==0.2.16
+langchain-core==0.2.38
 langchain-huggingface
 
 faiss-cpu
