@@ -1,7 +1,12 @@
 streamlit
-langchain
+transformers
+torch
+accelerate
+
+langchain==0.2.16
+langchain-community
+langchain-huggingface
+
 faiss-cpu
 pypdf
 sentence-transformers
-transformers
-accelerate
